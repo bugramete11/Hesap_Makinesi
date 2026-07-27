@@ -1,4 +1,3 @@
-using System;
 using System.ComponentModel.Design;
 
 namespace Hesap_Makinesi
@@ -34,15 +33,23 @@ namespace Hesap_Makinesi
                 {
                     Console.Write("Karekökü alınacak sayıyı girin: ");
                     double sayi = Convert.ToDouble(Console.ReadLine());
-                    if (sayi < 0)
+
+                    Console.Write("kök derecesini giriniz (karekök için 2, küpkök için 3):");
+                    double derece = Convert.ToDouble(Console.ReadLine());
+
+                    if (derece == 0)
                     {
-                        Console.WriteLine("HATA: Negatif bir sayının reel sayılarda karekökü alınamaz");
+                        Console.WriteLine("Hata: Kök derecesi 0 olamaz");
                     }
+                    else if (sayi < 0)
+                    {
+                        Console.WriteLine("Hata: karmaşık sayılarla karşılaşmamak için kök içi negatif girilemez");
 
-
+                    }
                     else
                     {
-                        Console.WriteLine("Sonuç: " + Math.Sqrt(sayi));
+                        double sonuç = Math.Pow(sayi, 1.0 / derece);
+                        Console.WriteLine("Sonuç: " + sonuç);
                     }
                 }
 
@@ -123,9 +130,9 @@ namespace Hesap_Makinesi
                 {
                     Console.WriteLine("Geçersiz bir tuşu bastınız  lütfen menüdeki numaralardan birini girin");
                 }
+                    }
                 }
             }
         }
-    }
-
+    
 
