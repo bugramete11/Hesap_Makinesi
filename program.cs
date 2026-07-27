@@ -34,7 +34,7 @@ namespace Hesap_Makinesi
                     Console.Write("Karekökü alınacak sayıyı girin: ");
                     double sayi = Convert.ToDouble(Console.ReadLine());
 
-                    Console.Write("kök derecesini giriniz (karekök için 2, küpkök için 3):");
+                    Console.Write("kök derecesini giriniz:");
                     double derece = Convert.ToDouble(Console.ReadLine());
 
                     if (derece == 0)
