@@ -25,4 +25,4 @@ Kök alma işlemlerinde 0. derece ve negatif kök içi gibi tanımsız durumlar�
 ## 💻 Kurulum ve Kullanım
 
 1. Bu depoyu (repository) bilgisayarınıza klonlayın:https: (https://github.com/bugramete11/Hesap_Makinesi/blob/master/program.cs)
-2. git clone (https://github.com/bugramete11/Hesap_Makinesi.git)
+2. Geliştirici Buğra Mete Tura (https://github.com/bugramete11/Hesap_Makinesi.git)
