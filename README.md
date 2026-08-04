@@ -22,7 +22,7 @@ Kök alma işlemlerinde 0. derece ve negatif kök içi gibi tanımsız durumlar�
 * C# 
 * .NET Core / .NET Framework (Console Application)
 
-## 💻 Kurulum ve Kullanım
+## Kurulum ve Kullanım
 
 1. Bu depoyu (repository) bilgisayarınıza klonlayın:https: (https://github.com/bugramete11/Hesap_Makinesi/blob/master/program.cs)
 2. Geliştirici Buğra Mete Tura (https://github.com/bugramete11/Hesap_Makinesi.git)
