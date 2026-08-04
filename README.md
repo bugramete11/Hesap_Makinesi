@@ -1,4 +1,4 @@
- # 🧮 Gelişmiş C# Konsol Hesap Makinesi
+ # Gelişmiş C# Konsol Hesap Makinesi
 
 Bu proje, C# ile geliştirilmiş, kullanıcı dostu ve kapsamlı bir konsol hesap makinesi uygulamasıdır. Temel matematiksel işlemlerin yanı sıra, gelişmiş kök alma mekaniği ve temel geometri hesaplamaları gibi ekstra özellikler sunar.
 
